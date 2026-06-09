@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://resine-et-lumiere.fr/sitemap.xml
+
+# Bloquer les dossiers non publics
+Disallow: /admin/
+Disallow: /backoffice/
+Disallow: /private/

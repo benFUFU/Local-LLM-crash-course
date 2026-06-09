@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO primaire -->
+  <title>Résine & Lumière | Bijoux en résine faits main – France</title>
+  <meta name="description" content="Bijoux en résine artisanaux fabriqués à la main en France. Bagues, colliers, boucles d'oreilles uniques aux couleurs chaudes de l'été. Livraison offerte dès 50 €.">
+  <meta name="keywords" content="bijoux résine, bijoux faits main, bijoux artisanaux France, résine époxy, bague résine, collier résine, boucles résine, bijou unique, cadeau femme">
+  <meta name="author" content="Résine & Lumière">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://resine-et-lumiere.fr/">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://resine-et-lumiere.fr/">
+  <meta property="og:title" content="Résine & Lumière | Bijoux artisanaux faits main en France">
+  <meta property="og:description" content="Chaque bijou est une pièce unique, coulée à la main avec de la résine époxy et des pigments naturels. Livraison en France & Europe.">
+  <meta property="og:image" content="https://resine-et-lumiere.fr/images/og-cover.jpg">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Résine & Lumière">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Résine & Lumière | Bijoux résine faits main France">
+  <meta name="twitter:description" content="Bijoux artisanaux en résine, pièces uniques fabriquées à la main en France.">
+  <meta name="twitter:image" content="https://resine-et-lumiere.fr/images/og-cover.jpg">
+
+  <!-- Données structurées JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "LocalBusiness",
+        "@id": "https://resine-et-lumiere.fr/#organization",
+        "name": "Résine & Lumière",
+        "description": "Création artisanale de bijoux en résine époxy faits main en France",
+        "url": "https://resine-et-lumiere.fr",
+        "telephone": "+33-6-00-00-00-00",
+        "email": "contact@resine-et-lumiere.fr",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "FR"
+        },
+        "priceRange": "€€",
+        "sameAs": [
+          "https://www.instagram.com/resine_et_lumiere",
+          "https://www.pinterest.fr/resineetlumiere"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://resine-et-lumiere.fr/#website",
+        "url": "https://resine-et-lumiere.fr",
+        "name": "Résine & Lumière",
+        "inLanguage": "fr-FR",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://resine-et-lumiere.fr/recherche?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Polices Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Navigation principale">
+      <a href="#" class="logo" aria-label="Résine & Lumière – accueil">
+        <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M20 8 C14 12 11 17 13 22 C15 27 20 30 20 30 C20 30 25 27 27 22 C29 17 26 12 20 8Z" fill="currentColor" opacity="0.3"/>
+          <circle cx="20" cy="20" r="3" fill="currentColor"/>
+        </svg>
+        <span class="logo-text">Résine <em>&</em> Lumière</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu" role="list">
+        <li><a href="#collections" class="nav-link">Collections</a></li>
+        <li><a href="#bestsellers" class="nav-link">Coups de cœur</a></li>
+        <li><a href="#savoir-faire" class="nav-link">Savoir-faire</a></li>
+        <li><a href="#about" class="nav-link">L'atelier</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="btn-icon" aria-label="Rechercher" id="searchBtn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+        <button class="btn-icon cart-btn" aria-label="Panier (0 article)" id="cartBtn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          <span class="cart-count" id="cartCount" aria-live="polite">0</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-bg">
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="hero-orb hero-orb-3"></div>
+      <div class="hero-particles" aria-hidden="true" id="particles"></div>
+    </div>
+
+    <div class="hero-content container">
+      <div class="hero-text">
+        <p class="hero-label">✦ Artisanat français · Pièces uniques</p>
+        <h1 class="hero-title" id="hero-title">
+          La beauté de la résine,<br>
+          <em>entre vos mains</em>
+        </h1>
+        <p class="hero-desc">Chaque bijou naît dans notre atelier français, coulé à la main avec amour et des pigments aux couleurs de l'été. Une pièce, un moment, une histoire.</p>
+        <div class="hero-cta">
+          <a href="#collections" class="btn btn-primary">Découvrir les collections</a>
+          <a href="#savoir-faire" class="btn btn-ghost">Notre savoir-faire</a>
+        </div>
+        <div class="hero-badges">
+          <span class="badge"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0l2 5h5l-4 3 1.5 5L8 10l-4.5 3L5 8 1 5h5z"/></svg> Fait main</span>
+          <span class="badge">🇫🇷 Fabriqué en France</span>
+          <span class="badge"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1a7 7 0 100 14A7 7 0 008 1zm0 2a5 5 0 110 10A5 5 0 018 3z"/></svg> Pièce unique</span>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-ring ring-outer"></div>
+        <div class="hero-ring ring-middle"></div>
+        <div class="hero-showcase">
+          <div class="showcase-item showcase-main">
+            <div class="jewel jewel-hero">
+              <div class="jewel-inner"></div>
+              <div class="jewel-shine"></div>
+            </div>
+            <p class="showcase-label">Collier Soleil d'Été</p>
+          </div>
+          <div class="showcase-item showcase-top-right">
+            <div class="jewel jewel-sm jewel-amber"></div>
+          </div>
+          <div class="showcase-item showcase-bottom-left">
+            <div class="jewel jewel-sm jewel-rose"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll" aria-label="Défiler vers le bas">
+      <span>Défiler</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ========== BANNIÈRE LIVRAISON ========== -->
+  <div class="promo-bar" role="banner">
+    <div class="promo-track">
+      <span>🚚 Livraison offerte dès 50 €</span>
+      <span>✦</span>
+      <span>⭐ Pièces uniques numérotées</span>
+      <span>✦</span>
+      <span>🎁 Emballage cadeau offert</span>
+      <span>✦</span>
+      <span>🇫🇷 Atelier basé en France</span>
+      <span>✦</span>
+      <span>💎 Résine époxy premium</span>
+      <span>✦</span>
+      <span>🚚 Livraison offerte dès 50 €</span>
+      <span>✦</span>
+      <span>⭐ Pièces uniques numérotées</span>
+      <span>✦</span>
+      <span>🎁 Emballage cadeau offert</span>
+      <span>✦</span>
+    </div>
+  </div>
+
+  <!-- ========== COLLECTIONS ========== -->
+  <section class="section collections" id="collections" aria-labelledby="collections-title">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Nos univers</p>
+        <h2 class="section-title" id="collections-title">Les Collections</h2>
+        <p class="section-desc">Explorez nos univers inspirés des paysages et saisons de France.</p>
+      </div>
+
+      <div class="collections-grid">
+        <article class="collection-card collection-card-large" style="--card-color: #C4522A;">
+          <div class="collection-bg">
+            <div class="collection-jewel-display">
+              <div class="display-jewel dj-1"></div>
+              <div class="display-jewel dj-2"></div>
+              <div class="display-jewel dj-3"></div>
+            </div>
+          </div>
+          <div class="collection-content">
+            <p class="collection-tag">Été 2025</p>
+            <h3 class="collection-name">Soleil de Provence</h3>
+            <p class="collection-desc">Teintes de lavande, ocre et abricot — l'essence du Sud dans chaque pièce.</p>
+            <a href="#bestsellers" class="btn btn-light">Voir la collection →</a>
+          </div>
+        </article>
+
+        <article class="collection-card" style="--card-color: #8B4A6B;">
+          <div class="collection-bg">
+            <div class="collection-jewel-display">
+              <div class="display-jewel dj-purple-1"></div>
+              <div class="display-jewel dj-purple-2"></div>
+            </div>
+          </div>
+          <div class="collection-content">
+            <p class="collection-tag">Romantique</p>
+            <h3 class="collection-name">Rose des Vents</h3>
+            <p class="collection-desc">Nuances de rose, bordeaux et or.</p>
+            <a href="#bestsellers" class="btn btn-light">Explorer →</a>
+          </div>
+        </article>
+
+        <article class="collection-card" style="--card-color: #2A6B5A;">
+          <div class="collection-bg">
+            <div class="collection-jewel-display">
+              <div class="display-jewel dj-green-1"></div>
+              <div class="display-jewel dj-green-2"></div>
+            </div>
+          </div>
+          <div class="collection-content">
+            <p class="collection-tag">Nature</p>
+            <h3 class="collection-name">Forêt Enchantée</h3>
+            <p class="collection-desc">Verts profonds, malachite et lichens.</p>
+            <a href="#bestsellers" class="btn btn-light">Explorer →</a>
+          </div>
+        </article>
+
+        <article class="collection-card" style="--card-color: #4A6B8B;">
+          <div class="collection-bg">
+            <div class="collection-jewel-display">
+              <div class="display-jewel dj-blue-1"></div>
+              <div class="display-jewel dj-blue-2"></div>
+            </div>
+          </div>
+          <div class="collection-content">
+            <p class="collection-tag">Évasion</p>
+            <h3 class="collection-name">Méditerranée</h3>
+            <p class="collection-desc">Bleus azur, turquoise et sable doré.</p>
+            <a href="#bestsellers" class="btn btn-light">Explorer →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== BESTSELLERS ========== -->
+  <section class="section bestsellers" id="bestsellers" aria-labelledby="bestsellers-title">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Les préférés</p>
+        <h2 class="section-title" id="bestsellers-title">Coups de Cœur</h2>
+        <p class="section-desc">Les pièces que nos clientes adorent.</p>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="Filtrer par catégorie">
+        <button class="filter-btn active" role="tab" aria-selected="true" data-filter="all">Tout</button>
+        <button class="filter-btn" role="tab" aria-selected="false" data-filter="colliers">Colliers</button>
+        <button class="filter-btn" role="tab" aria-selected="false" data-filter="bagues">Bagues</button>
+        <button class="filter-btn" role="tab" aria-selected="false" data-filter="boucles">Boucles d'oreilles</button>
+        <button class="filter-btn" role="tab" aria-selected="false" data-filter="bracelets">Bracelets</button>
+      </div>
+
+      <div class="products-grid" id="productsGrid">
+
+        <!-- Produit 1 -->
+        <article class="product-card" data-category="colliers" itemscope itemtype="https://schema.org/Product">
+          <div class="product-img-wrap">
+            <div class="product-img" style="--p1: #E8845C; --p2: #F0A860; --p3: #C4522A;">
+              <div class="p-jewel p-pendant"></div>
+              <div class="p-jewel p-pendant-glow"></div>
+            </div>
+            <div class="product-badges">
+              <span class="product-badge badge-new">Nouveau</span>
+            </div>
+            <button class="product-wishlist" aria-label="Ajouter aux favoris">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+            </button>
+            <div class="product-overlay">
+              <button class="btn btn-primary btn-sm add-to-cart"
+                data-id="1"
+                data-name="Pendentif Soleil d'Ambre"
+                data-price="38"
+                data-category="colliers">
+                Ajouter au panier
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <p class="product-collection" itemprop="brand">Soleil de Provence</p>
+            <h3 class="product-name" itemprop="name">Pendentif Soleil d'Ambre</h3>
+            <div class="product-rating" aria-label="Note : 5 sur 5">
+              <span class="stars">★★★★★</span>
+              <span class="review-count">(24)</span>
+            </div>
+            <div class="product-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+              <span class="price-current" itemprop="price" content="38">38 €</span>
+              <meta itemprop="priceCurrency" content="EUR">
+              <meta itemprop="availability" content="https://schema.org/InStock">
+            </div>
+            <p class="product-desc" itemprop="description">Ambre chaud et inclusions dorées sur chaîne dorée. Pièce n°1/1.</p>
+          </div>
+        </article>
+
+        <!-- Produit 2 -->
+        <article class="product-card product-card-featured" data-category="bagues" itemscope itemtype="https://schema.org/Product">
+          <div class="product-img-wrap">
+            <div class="product-img" style="--p1: #8B4A6B; --p2: #D4589A; --p3: #F5C0D8;">
+              <div class="p-jewel p-ring"></div>
+              <div class="p-jewel p-ring-gem"></div>
+            </div>
+            <div class="product-badges">
+              <span class="product-badge badge-bestseller">Bestseller</span>
+            </div>
+            <button class="product-wishlist" aria-label="Ajouter aux favoris">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+            </button>
+            <div class="product-overlay">
+              <button class="btn btn-primary btn-sm add-to-cart"
+                data-id="2"
+                data-name="Bague Pivoine Sauvage"
+                data-price="28"
+                data-category="bagues">
+                Ajouter au panier
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <p class="product-collection">Rose des Vents</p>
+            <h3 class="product-name" itemprop="name">Bague Pivoine Sauvage</h3>
+            <div class="product-rating" aria-label="Note : 5 sur 5">
+              <span class="stars">★★★★★</span>
+              <span class="review-count">(47)</span>
+            </div>
+            <div class="product-price">
+              <span class="price-current">28 €</span>
+            </div>
+            <p class="product-desc">Nuances de rose et pétales séchés incrustés. Taille ajustable.</p>
+          </div>
+        </article>
+
+        <!-- Produit 3 -->
+        <article class="product-card" data-category="boucles" itemscope itemtype="https://schema.org/Product">
+          <div class="product-img-wrap">
+            <div class="product-img" style="--p1: #E8A045; --p2: #F5C870; --p3: #D4810A;">
+              <div class="p-jewel p-earring p-earring-left"></div>
+              <div class="p-jewel p-earring p-earring-right"></div>
+            </div>
+            <div class="product-badges">
+              <span class="product-badge badge-new">Nouveau</span>
+            </div>
+            <button class="product-wishlist" aria-label="Ajouter aux favoris">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+            </button>
+            <div class="product-overlay">
+              <button class="btn btn-primary btn-sm add-to-cart"
+                data-id="3"
+                data-name="Créoles Miel & Soleil"
+                data-price="32"
+                data-category="boucles">
+                Ajouter au panier
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <p class="product-collection">Soleil de Provence</p>
+            <h3 class="product-name" itemprop="name">Créoles Miel & Soleil</h3>
+            <div class="product-rating" aria-label="Note : 4.8 sur 5">
+              <span class="stars">★★★★★</span>
+              <span class="review-count">(31)</span>
+            </div>
+            <div class="product-price">
+              <span class="price-current">32 €</span>
+            </div>
+            <p class="product-desc">Demi-lune en résine miel avec paillettes dorées. Montures acier inoxydable.</p>
+          </div>
+        </article>
+
+        <!-- Produit 4 -->
+        <article class="product-card" data-category="colliers" itemscope itemtype="https://schema.org/Product">
+          <div class="product-img-wrap">
+            <div class="product-img" style="--p1: #2A6B5A; --p2: #4E9B84; --p3: #1A4A3A;">
+              <div class="p-jewel p-pendant p-pendant-leaf"></div>
+            </div>
+            <button class="product-wishlist" aria-label="Ajouter aux favoris">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+            </button>
+            <div class="product-overlay">
+              <button class="btn btn-primary btn-sm add-to-cart"
+                data-id="4"
+                data-name="Collier Feuille Jade"
+                data-price="42"
+                data-category="colliers">
+                Ajouter au panier
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <p class="product-collection">Forêt Enchantée</p>
+            <h3 class="product-name" itemprop="name">Collier Feuille Jade</h3>
+            <div class="product-rating" aria-label="Note : 4.9 sur 5">
+              <span class="stars">★★★★★</span>
+              <span class="review-count">(18)</span>
+            </div>
+            <div class="product-price">
+              <span class="price-current">42 €</span>
+            </div>
+            <p class="product-desc">Feuille stylisée en résine vert jade, veinures or incluses.</p>
+          </div>
+        </article>
+
+        <!-- Produit 5 -->
+        <article class="product-card" data-category="bracelets" itemscope itemtype="https://schema.org/Product">
+          <div class="product-img-wrap">
+            <div class="product-img" style="--p1: #4A6B8B; --p2: #7BA4C8; --p3: #2A4A6A;">
+              <div class="p-jewel p-bracelet"></div>
+            </div>
+            <div class="product-badges">
+              <span class="product-badge badge-limited">Limité</span>
+            </div>
+            <button class="product-wishlist" aria-label="Ajouter aux favoris">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+            </button>
+            <div class="product-overlay">
+              <button class="btn btn-primary btn-sm add-to-cart"
+                data-id="5"
+                data-name="Bracelet Vague Azur"
+                data-price="35"
+                data-category="bracelets">
+                Ajouter au panier
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <p class="product-collection">Méditerranée</p>
+            <h3 class="product-name" itemprop="name">Bracelet Vague Azur</h3>
+            <div class="product-rating" aria-label="Note : 5 sur 5">
+              <span class="stars">★★★★★</span>
+              <span class="review-count">(22)</span>
+            </div>
+            <div class="product-price">
+              <span class="price-current">35 €</span>
+            </div>
+            <p class="product-desc">Effet vague turquoise et blanc nacré, finitions argent.</p>
+          </div>
+        </article>
+
+        <!-- Produit 6 -->
+        <article class="product-card" data-category="boucles" itemscope itemtype="https://schema.org/Product">
+          <div class="product-img-wrap">
+            <div class="product-img" style="--p1: #C4522A; --p2: #E87A50; --p3: #8B3018;">
+              <div class="p-jewel p-stud p-stud-left"></div>
+              <div class="p-jewel p-stud p-stud-right"></div>
+            </div>
+            <button class="product-wishlist" aria-label="Ajouter aux favoris">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+            </button>
+            <div class="product-overlay">
+              <button class="btn btn-primary btn-sm add-to-cart"
+                data-id="6"
+                data-name="Puces Terre de Sienne"
+                data-price="22"
+                data-category="boucles">
+                Ajouter au panier
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <p class="product-collection">Soleil de Provence</p>
+            <h3 class="product-name" itemprop="name">Puces Terre de Sienne</h3>
+            <div class="product-rating" aria-label="Note : 4.7 sur 5">
+              <span class="stars">★★★★☆</span>
+              <span class="review-count">(35)</span>
+            </div>
+            <div class="product-price">
+              <span class="price-current">22 €</span>
+            </div>
+            <p class="product-desc">Puces rondes en résine terracotta, dorures à l'or fin.</p>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="products-more">
+        <a href="#" class="btn btn-outline">Voir toute la boutique</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SAVOIR-FAIRE ========== -->
+  <section class="section savoir-faire" id="savoir-faire" aria-labelledby="process-title">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">L'artisanat</p>
+        <h2 class="section-title" id="process-title">Du Studio à Votre Main</h2>
+        <p class="section-desc">Chaque bijou est une petite aventure de création.</p>
+      </div>
+
+      <div class="process-steps">
+        <article class="process-step">
+          <div class="step-number">01</div>
+          <div class="step-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M24 4C13 4 4 13 4 24s9 20 20 20 20-9 20-20S35 4 24 4z"/>
+              <path d="M24 16v8l6 4"/>
+              <circle cx="24" cy="24" r="3" fill="currentColor" stroke="none"/>
+            </svg>
+          </div>
+          <h3 class="step-title">Conception</h3>
+          <p class="step-desc">Chaque design naît d'une esquisse, inspirée des paysages et lumières françaises. Couleurs, formes, textures — tout est pensé à la main.</p>
+        </article>
+
+        <div class="process-connector" aria-hidden="true"></div>
+
+        <article class="process-step">
+          <div class="step-number">02</div>
+          <div class="step-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <rect x="8" y="16" width="32" height="24" rx="2"/>
+              <path d="M16 16V12a8 8 0 0116 0v4"/>
+              <circle cx="24" cy="28" r="3" fill="currentColor" stroke="none"/>
+            </svg>
+          </div>
+          <h3 class="step-title">Coulée résine</h3>
+          <p class="step-desc">La résine époxy est mélangée avec des pigments naturels, paillettes et inclusions florales. Chaque coulée est unique, impossible à reproduire à l'identique.</p>
+        </article>
+
+        <div class="process-connector" aria-hidden="true"></div>
+
+        <article class="process-step">
+          <div class="step-number">03</div>
+          <div class="step-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M32 8L40 16l-20 20-8 2 2-8 20-20z"/>
+              <path d="M28 12l8 8"/>
+            </svg>
+          </div>
+          <h3 class="step-title">Finitions</h3>
+          <p class="step-desc">Ponçage, polissage, montage sur les supports métalliques (acier inox, doré ou argenté). Chaque pièce passe par 6 étapes de finition.</p>
+        </article>
+
+        <div class="process-connector" aria-hidden="true"></div>
+
+        <article class="process-step">
+          <div class="step-number">04</div>
+          <div class="step-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M24 4l3 9h9l-7 5 3 9-8-6-8 6 3-9-7-5h9z"/>
+            </svg>
+          </div>
+          <h3 class="step-title">Contrôle qualité</h3>
+          <p class="step-desc">Chaque bijou est photographié, numéroté et inspecté avant emballage. Livré dans un écrin artisanal avec sa carte de certification.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT / L'ATELIER ========== -->
+  <section class="section about" id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual" aria-hidden="true">
+          <div class="about-img-wrap">
+            <div class="about-img">
+              <div class="atelier-scene">
+                <div class="atelier-table"></div>
+                <div class="atelier-tool tool-1"></div>
+                <div class="atelier-tool tool-2"></div>
+                <div class="atelier-mold"></div>
+                <div class="atelier-jewel-wip"></div>
+                <div class="atelier-sparkle s1"></div>
+                <div class="atelier-sparkle s2"></div>
+                <div class="atelier-sparkle s3"></div>
+              </div>
+            </div>
+            <div class="about-badge-float">
+              <span class="badge-float-num">+500</span>
+              <span class="badge-float-text">pièces créées</span>
+            </div>
+          </div>
+          <div class="about-img-secondary">
+            <div class="about-img-sm">
+              <div class="jewel-stack">
+                <div class="stack-jewel sj-1"></div>
+                <div class="stack-jewel sj-2"></div>
+                <div class="stack-jewel sj-3"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <p class="section-label">Notre histoire</p>
+          <h2 class="section-title" id="about-title">L'Atelier</h2>
+          <p class="about-text">Née d'une passion pour les couleurs et les matières, <strong>Résine & Lumière</strong> est un atelier artisanal français où chaque bijou est une histoire.</p>
+          <p class="about-text">Installée au cœur de la France, je travaille seule — à la main, au rythme des saisons. Pas de production en série, pas de machine. Juste des outils, de la résine, et beaucoup d'amour.</p>
+          <p class="about-text">Mes inspirations ? Les marchés de Provence, les couchers de soleil sur la Loire, la lumière dorée de l'été français. Je traduis tout ça en bijoux que vous pouvez porter chaque jour.</p>
+
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">500+</span>
+              <span class="stat-label">Pièces créées</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">4.9/5</span>
+              <span class="stat-label">Note clients</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">100%</span>
+              <span class="stat-label">Fait main</span>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn btn-primary">Me contacter</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TÉMOIGNAGES ========== -->
+  <section class="section testimonials" aria-labelledby="reviews-title">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Elles adorent</p>
+        <h2 class="section-title" id="reviews-title">Ce que nos clientes disent</h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <blockquote class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Le pendentif est absolument magnifique. La qualité est incroyable pour ce prix. J'ai reçu tellement de compliments ! L'emballage était aussi très soigné."</p>
+          <footer class="testimonial-author">
+            <div class="author-avatar" style="--av: #C4522A;">M</div>
+            <div>
+              <cite class="author-name">Marie-Léa T.</cite>
+              <p class="author-location">Lyon · Pendentif Soleil d'Ambre</p>
+            </div>
+          </footer>
+        </blockquote>
+
+        <blockquote class="testimonial-card testimonial-featured">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Je cherchais un cadeau unique pour ma mère. La bague pivoine était parfaite — une vraie œuvre d'art portée au doigt. Livraison ultra-rapide et bijou exactement comme en photo."</p>
+          <footer class="testimonial-author">
+            <div class="author-avatar" style="--av: #8B4A6B;">S</div>
+            <div>
+              <cite class="author-name">Sophie D.</cite>
+              <p class="author-location">Paris · Bague Pivoine Sauvage</p>
+            </div>
+          </footer>
+        </blockquote>
+
+        <blockquote class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"J'ai commandé les créoles miel et je les porte tous les jours. Légères, résistantes, et tellement jolies. Je vais en recommander d'autres !"</p>
+          <footer class="testimonial-author">
+            <div class="author-avatar" style="--av: #E8A045;">C</div>
+            <div>
+              <cite class="author-name">Camille R.</cite>
+              <p class="author-location">Marseille · Créoles Miel & Soleil</p>
+            </div>
+          </footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== INSTAGRAM / GALERIE ========== -->
+  <section class="section instagram" aria-labelledby="gallery-title">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">@resine_et_lumiere</p>
+        <h2 class="section-title" id="gallery-title">Notre Univers</h2>
+        <p class="section-desc">Suivez l'atelier au quotidien sur Instagram.</p>
+      </div>
+
+      <div class="gallery-grid" aria-label="Galerie Instagram">
+        <div class="gallery-item gi-1" aria-label="Photo atelier 1">
+          <div class="gallery-jewel" style="--c1: #C4522A; --c2: #F0A860;"></div>
+          <div class="gallery-hover">
+            <svg viewBox="0 0 24 24" fill="white" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </div>
+        </div>
+        <div class="gallery-item gi-2" aria-label="Photo atelier 2">
+          <div class="gallery-jewel" style="--c1: #8B4A6B; --c2: #D4589A;"></div>
+          <div class="gallery-hover"><svg viewBox="0 0 24 24" fill="white" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div>
+        </div>
+        <div class="gallery-item gi-3" aria-label="Photo atelier 3">
+          <div class="gallery-jewel" style="--c1: #E8A045; --c2: #F5C870;"></div>
+          <div class="gallery-hover"><svg viewBox="0 0 24 24" fill="white" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div>
+        </div>
+        <div class="gallery-item gi-4" aria-label="Photo atelier 4">
+          <div class="gallery-jewel" style="--c1: #2A6B5A; --c2: #4E9B84;"></div>
+          <div class="gallery-hover"><svg viewBox="0 0 24 24" fill="white" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div>
+        </div>
+        <div class="gallery-item gi-5" aria-label="Photo atelier 5">
+          <div class="gallery-jewel" style="--c1: #4A6B8B; --c2: #7BA4C8;"></div>
+          <div class="gallery-hover"><svg viewBox="0 0 24 24" fill="white" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div>
+        </div>
+        <div class="gallery-item gi-6" aria-label="Photo atelier 6">
+          <div class="gallery-jewel" style="--c1: #C4522A; --c2: #8B4A6B;"></div>
+          <div class="gallery-hover"><svg viewBox="0 0 24 24" fill="white" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div>
+        </div>
+      </div>
+
+      <div class="instagram-cta">
+        <a href="#" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="18" height="18"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073z"/></svg>
+          Suivre sur Instagram
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== NEWSLETTER ========== -->
+  <section class="section newsletter" aria-labelledby="newsletter-title">
+    <div class="container">
+      <div class="newsletter-inner">
+        <div class="newsletter-deco" aria-hidden="true">
+          <div class="nl-orb nl-orb-1"></div>
+          <div class="nl-orb nl-orb-2"></div>
+        </div>
+        <div class="newsletter-content">
+          <p class="section-label">Restez informée</p>
+          <h2 class="newsletter-title" id="newsletter-title">Les nouvelles créations en avant-première</h2>
+          <p class="newsletter-desc">Inscrivez-vous pour recevoir en exclusivité les nouvelles collections, offres et coulisses de l'atelier.</p>
+          <form class="newsletter-form" action="#" method="post" novalidate aria-label="Inscription newsletter">
+            <div class="form-group">
+              <label for="nl-email" class="sr-only">Votre adresse e-mail</label>
+              <input type="email" id="nl-email" name="email" placeholder="votre@email.fr" required autocomplete="email">
+              <button type="submit" class="btn btn-primary">Je m'inscris</button>
+            </div>
+            <p class="form-note">Pas de spam, désinscription en un clic. En vous inscrivant vous acceptez notre <a href="#">politique de confidentialité</a>.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="section contact" id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="section-label">Échangeons</p>
+          <h2 class="section-title" id="contact-title">Nous Contacter</h2>
+          <p class="contact-text">Une question sur une pièce, une commande personnalisée ? Je réponds dans les 24h.</p>
+
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <p class="contact-label">Email</p>
+                <a href="mailto:contact@resine-et-lumiere.fr" class="contact-value">contact@resine-et-lumiere.fr</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.93 13.5a19.79 19.79 0 01-3.07-8.67A2 2 0 013.84 2.68h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+              </div>
+              <div>
+                <p class="contact-label">Téléphone</p>
+                <a href="tel:+33600000000" class="contact-value">06 00 00 00 00</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="12" y1="8" x2="12" y2="16"/></svg>
+              </div>
+              <div>
+                <p class="contact-label">Commandes sur-mesure</p>
+                <p class="contact-value">Délai : 2–3 semaines</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" action="#" method="post" novalidate aria-label="Formulaire de contact">
+          <div class="form-row">
+            <div class="field-group">
+              <label for="c-name">Prénom & Nom</label>
+              <input type="text" id="c-name" name="name" placeholder="Marie Dupont" required autocomplete="name">
+            </div>
+            <div class="field-group">
+              <label for="c-email">Email</label>
+              <input type="email" id="c-email" name="email" placeholder="marie@email.fr" required autocomplete="email">
+            </div>
+          </div>
+          <div class="field-group">
+            <label for="c-subject">Sujet</label>
+            <select id="c-subject" name="subject">
+              <option value="">Choisir un sujet…</option>
+              <option value="commande">Question sur une commande</option>
+              <option value="personnalise">Bijou sur-mesure</option>
+              <option value="retour">Retour / échange</option>
+              <option value="autre">Autre</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="c-message">Message</label>
+            <textarea id="c-message" name="message" rows="5" placeholder="Votre message…" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Envoyer le message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo logo-light" aria-label="Résine & Lumière">
+            <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M20 8 C14 12 11 17 13 22 C15 27 20 30 20 30 C20 30 25 27 27 22 C29 17 26 12 20 8Z" fill="currentColor" opacity="0.3"/>
+              <circle cx="20" cy="20" r="3" fill="currentColor"/>
+            </svg>
+            <span class="logo-text">Résine <em>&</em> Lumière</span>
+          </a>
+          <p class="footer-tagline">Bijoux artisanaux en résine, fabriqués à la main en France.</p>
+          <div class="social-links" aria-label="Réseaux sociaux">
+            <a href="#" aria-label="Instagram" rel="noopener noreferrer" class="social-link">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="#" aria-label="Pinterest" rel="noopener noreferrer" class="social-link">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.373 0 0 5.373 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738a.36.36 0 01.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.632-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+            </a>
+            <a href="#" aria-label="TikTok" rel="noopener noreferrer" class="social-link">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.19 8.19 0 004.79 1.54V6.79a4.85 4.85 0 01-1.02-.1z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <nav class="footer-nav" aria-label="Navigation boutique">
+          <h3 class="footer-nav-title">Boutique</h3>
+          <ul role="list">
+            <li><a href="#collections">Toutes les collections</a></li>
+            <li><a href="#bestsellers">Coups de cœur</a></li>
+            <li><a href="#">Bijoux sur-mesure</a></li>
+            <li><a href="#">Coffrets cadeaux</a></li>
+            <li><a href="#">Nouveautés</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-nav" aria-label="Navigation informations">
+          <h3 class="footer-nav-title">Informations</h3>
+          <ul role="list">
+            <li><a href="#about">L'atelier</a></li>
+            <li><a href="#savoir-faire">Notre savoir-faire</a></li>
+            <li><a href="#">Livraison & retours</a></li>
+            <li><a href="#">Entretien des bijoux</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-trust">
+          <h3 class="footer-nav-title">Paiement sécurisé</h3>
+          <div class="payment-icons">
+            <span class="payment-icon">VISA</span>
+            <span class="payment-icon">MC</span>
+            <span class="payment-icon">PayPal</span>
+            <span class="payment-icon">CB</span>
+          </div>
+          <div class="trust-badges">
+            <div class="trust-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <span>Paiement sécurisé</span>
+            </div>
+            <div class="trust-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              <span>Retour sous 14 jours</span>
+            </div>
+            <div class="trust-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+              <span>Fait avec amour 🇫🇷</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2025 Résine & Lumière — Tous droits réservés</p>
+        <nav aria-label="Liens légaux">
+          <a href="#">Mentions légales</a>
+          <a href="#">CGV</a>
+          <a href="#">Politique de confidentialité</a>
+          <a href="#">Cookies</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== PANIER SLIDE-IN ========== -->
+  <div class="cart-overlay" id="cartOverlay" aria-hidden="true"></div>
+  <aside class="cart-panel" id="cartPanel" role="dialog" aria-labelledby="cart-title" aria-hidden="true">
+    <div class="cart-header">
+      <h2 id="cart-title">Votre Panier</h2>
+      <button class="btn-icon close-cart" id="closeCart" aria-label="Fermer le panier">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty" id="cartEmpty">
+        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M8 8h6l4 28h28l4-20H16"/>
+          <circle cx="26" cy="44" r="3"/>
+          <circle cx="42" cy="44" r="3"/>
+        </svg>
+        <p>Votre panier est vide</p>
+        <a href="#bestsellers" class="btn btn-primary btn-sm close-cart-link">Voir les bijoux</a>
+      </div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none;">
+      <div class="cart-total">
+        <span>Total</span>
+        <span class="cart-total-price" id="cartTotal">0 €</span>
+      </div>
+      <p class="cart-shipping-note">🚚 Livraison offerte dès 50 €</p>
+      <button class="btn btn-primary btn-full" id="checkoutBtn">Commander</button>
+    </div>
+  </aside>
+
+  <!-- ========== TOAST NOTIFICATION ========== -->
+  <div class="toast" id="toast" role="alert" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
